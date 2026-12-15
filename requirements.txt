@@ -1,0 +1,11 @@
+streamlit
+python-docx
+pdfplumber
+pandas
+openpyxl
+pillow
+google-genai
+google-api-python-client
+google-auth
+gTTS
+requests
